@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/bal/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/bal/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/bal",
+  "projects": {
+    "bal": {
+      "type": "application",
+      "root": "apps/bal",
+      "entryFile": "main",
+      "sourceRoot": "apps/bal/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/bal/tsconfig.app.json"
+      }
+    },
+    "event-service": {
+      "type": "application",
+      "root": "apps/event-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/event-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/event-service/tsconfig.app.json"
+      }
+    },
+    "rsvp-service": {
+      "type": "application",
+      "root": "apps/rsvp-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/rsvp-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/rsvp-service/tsconfig.app.json"
+      }
+    },
+    "update-service": {
+      "type": "application",
+      "root": "apps/update-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/update-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/update-service/tsconfig.app.json"
+      }
+    }
+  }
+}
